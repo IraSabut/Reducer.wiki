@@ -1,5 +1,5 @@
-Welcome to the Reducer wiki!
-TABLES
+# Welcome to the Reducer wiki!
+## TABLES
 
 "CREATE TABLE USERS ("
                 + "ID_USER SERIAL, "
